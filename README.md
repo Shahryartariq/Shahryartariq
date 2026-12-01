@@ -77,11 +77,16 @@ A recipe website with an AI kitchen helper. Search about 800 recipes from around
 
 ## Open source
 
-Pull requests I've opened, waiting for review:
+Merged:
 
+- **sanitize-html** (ApostropheCMS): [keep `transformTags` names from leaking into later closing tags](https://github.com/apostrophecms/apostrophe/pull/5782)
+
+In review:
+
+- **launder** (ApostropheCMS): [accept `mailto:`, `tel:` and `sms:` in any letter case](https://github.com/apostrophecms/apostrophe/pull/5785)
+- **launder** (ApostropheCMS): [return the default from `launder.date` for input that is not a date](https://github.com/apostrophecms/apostrophe/pull/5784)
 - **better-auth:** [stop uuid id defaults from causing Prisma and Drizzle schema drift](https://github.com/better-auth/better-auth/pull/12944)
 - **better-auth:** [load auth configs that import `server-only`](https://github.com/better-auth/better-auth/pull/12945)
-- **apostrophe:** [keep sanitize-html `transformTags` names from leaking into later closing tags](https://github.com/apostrophecms/apostrophe/pull/5782)
 
 ## Other work
 
