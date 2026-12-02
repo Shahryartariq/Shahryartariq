@@ -79,6 +79,7 @@ A recipe website with an AI kitchen helper. Search about 800 recipes from around
 
 Merged:
 
+- **tailwind-merge:** [stop `translate-none` from overriding a later `translate-x`, `translate-y` or `translate-z` class](https://github.com/dcastil/tailwind-merge/pull/777), released in v3.7.3
 - **sanitize-html** (ApostropheCMS): [keep `transformTags` names from leaking into later closing tags](https://github.com/apostrophecms/apostrophe/pull/5782)
 
 In review:
