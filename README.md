@@ -8,11 +8,11 @@ Full-stack developer at VisionTech in Islamabad, Pakistan. I build web apps with
 
 ## Featured: Bitebox
 
-**[Bitebox](https://github.com/Shahryartariq/bitebox) · [live demo](https://bitebox-one.vercel.app)**
+**[Bitebox](https://github.com/Shahryartariq/bitebox) · [live demo](https://bitebox-recipes.vercel.app)**
 
 A recipe website with an AI kitchen helper. Search about 800 recipes from around the world, including Pakistani favourites written for home kitchens, or paste a link from any recipe site.
 
-<a href="https://bitebox-one.vercel.app"><img src="https://raw.githubusercontent.com/Shahryartariq/bitebox/main/docs/screenshots/home.jpg" alt="Bitebox home page with recipe search and Pakistani favourites" width="80%"></a>
+<a href="https://bitebox-recipes.vercel.app"><img src="https://raw.githubusercontent.com/Shahryartariq/bitebox/main/docs/screenshots/home.jpg" alt="Bitebox home page with recipe search and Pakistani favourites" width="80%"></a>
 
 - **Cook with what you have.** Add the ingredients in your kitchen and Bitebox ranks recipes by how many of them each one uses and how little else you'd need to buy.
 - **Swap a missing ingredient.** One tap suggests replacements with amounts for that recipe, and says how the taste or texture changes.
