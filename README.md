@@ -72,10 +72,14 @@ A recipe website with an AI kitchen helper. Search about 800 recipes from around
 Merged:
 
 - **tailwind-merge:** [stop `translate-none` from overriding a later `translate-x`, `translate-y` or `translate-z` class](https://github.com/dcastil/tailwind-merge/pull/777), released in v3.7.3
+- **tailwind-merge:** [make `scale-none` merge with the other scale classes](https://github.com/dcastil/tailwind-merge/pull/783)
+- **tailwind-merge:** [stop `line-clamp` from keeping earlier `overflow-x` and `overflow-y` classes](https://github.com/dcastil/tailwind-merge/pull/784)
 - **sanitize-html** (ApostropheCMS): [keep `transformTags` names from leaking into later closing tags](https://github.com/apostrophecms/apostrophe/pull/5782)
 
 In review:
 
+- **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
+- **Ant Design:** [document the Tour `steps` prop and correct the `onChange` description](https://github.com/ant-design/ant-design/pull/60043)
 - **launder** (ApostropheCMS): [accept `mailto:`, `tel:` and `sms:` in any letter case](https://github.com/apostrophecms/apostrophe/pull/5785)
 - **launder** (ApostropheCMS): [return the default from `launder.date` for input that is not a date](https://github.com/apostrophecms/apostrophe/pull/5784)
 - **better-auth:** [stop uuid id defaults from causing Prisma and Drizzle schema drift](https://github.com/better-auth/better-auth/pull/12944)
