@@ -109,7 +109,8 @@ function render(repos, readme) {
   return blocks.join("\n").trimEnd();
 }
 
-const readme = readFileSync(README, "utf8");
+// Windows checkouts may hold CRLF line endings; compare and write with LF.
+const readme = readFileSync(README, "utf8").replace(/\r\n/g, "\n");
 if (!readme.includes(START) || !readme.includes(END)) {
   throw new Error(`README.md needs a ${START} line and a ${END} line around the project tables.`);
 }
