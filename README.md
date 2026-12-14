@@ -24,46 +24,50 @@ A recipe website with an AI kitchen helper. Search about 800 recipes from around
 
 ## Projects
 
+<!-- projects:start -->
+
 ### AI
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Tensorwire](https://github.com/Shahryartariq/tensorwire)** · [live](https://tensorwire.vercel.app) | Today's AI news on one page. Reads 58 feeds from AI labs, newsrooms and independent builders every 15 minutes, and lists each story once with every source. | Next.js 16, TypeScript, RSS/Atom parsing, Vitest, Playwright |
-| **[TidyText](https://github.com/Shahryartariq/tidytext)** · [live](https://tidytext.vercel.app) | Free, private text cleaner. Fixes PDF line breaks, removes extra spaces and duplicates, fixes grammar, paraphrases and counts words, all in the browser. | Django, vanilla JS, Transformers.js, Docker |
+| **[Tensorwire](https://github.com/Shahryartariq/tensorwire)** · [live](https://tensorwire.vercel.app) | Today's AI news on one page. Reads 58 feeds from AI labs, newsrooms and independent builders every hour, and lists each story once with every source. | Next.js, TypeScript, Vitest, Playwright |
+| **[TidyText](https://github.com/Shahryartariq/tidytext)** · [live](https://tidytext.vercel.app) | Free, private text cleaner. Fixes PDF line breaks, removes extra spaces and duplicates, fixes grammar, paraphrases and counts words, all in the browser. | Django, JavaScript, Python, Transformers.js, Docker |
 
 ### Blockchain
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Satscope](https://github.com/Shahryartariq/satscope)** · [live](https://satscope.vercel.app) | Bitcoin wallet checkup. Finds inscriptions and Runes at risk of being spent by accident and fixes them in one signed transaction (PSBT); proves address ownership with BIP-322. | Next.js 16, TypeScript, bitcoinjs-lib, LaserEyes, Vitest, Playwright |
-| **[Hashwire](https://github.com/Shahryartariq/hashwire)** · [live](https://hashwire.vercel.app) | Crypto news by blockchain. 22 networks, each with its own page, live price and 24h change. Reads 38 feeds every 15 minutes and groups reports of the same story. | Next.js 16, TypeScript, CoinGecko API, Vitest, Playwright |
-| **[Portfolio](https://github.com/Shahryartariq/portfolio)** · [live](https://shehryartariq.vercel.app) | My portfolio. The experience timeline is a hash-linked chain you can verify in the browser, the contact form does proof of work before sending, and my GitHub contributions render as a 3D city. | Next.js 16, TypeScript, three.js, Web Crypto, Web Workers |
+| **[Hashwire](https://github.com/Shahryartariq/hashwire)** · [live](https://hashwire.vercel.app) | Crypto news by blockchain. 22 networks, each with its own page, live price and 24h change. Reads 38 feeds every hour and groups reports of the same story. | Next.js, TypeScript, CoinGecko API, Vitest, Playwright |
+| **[Portfolio](https://github.com/Shahryartariq/portfolio)** · [live](https://shehryartariq.vercel.app) | My portfolio. The experience timeline is a hash-linked chain you can verify in the browser, the contact form does proof of work before sending, and my GitHub contributions render as a 3D city. | Next.js, TypeScript, Web Crypto, Web Workers, Playwright |
+| **[Satscope](https://github.com/Shahryartariq/satscope)** · [live](https://satscope.vercel.app) | Bitcoin wallet checkup. Finds inscriptions and Runes at risk of being spent by accident and fixes them in one signed transaction (PSBT); proves address ownership with BIP-322. | Next.js, TypeScript, LaserEyes, Playwright |
 
 ### Real-time and social
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Zaproom](https://github.com/Shahryartariq/zaproom)** · [live](https://zaproom.vercel.app) | Video, voice and text chat in the browser with no sign-up: a live lobby of rooms, a global chat with private messages, text-only rooms and random 1-to-1 stranger chat. | Next.js 16, TypeScript, LiveKit (WebRTC), Postgres, Vitest, Playwright |
-| **[Flexit](https://github.com/Shahryartariq/flexit)** · [live](https://getflexit.vercel.app) | A feed for sharing what you made, learned or achieved, in any skill. Live feed, likes, comments and notifications. Every rule, from row level security to rate limits, is enforced in the database. | Next.js 16, Supabase (Postgres, Auth, Storage, Realtime), Zod, Vitest, Playwright |
-| **[Whisperbox](https://github.com/Shahryartariq/whisperbox)** · [live](https://getwhisperbox.vercel.app) | Ask a question, share the link and read anonymous answers as they arrive. Nobody signs up. Firestore security rules do the protecting, and they have their own tests. | Next.js 16, Firebase (Firestore, Anonymous Auth), Vitest, Playwright |
+| **[Flexit](https://github.com/Shahryartariq/flexit)** · [live](https://getflexit.vercel.app) | A feed for sharing what you made, learned or achieved, in any skill. Live feed, likes, comments and notifications. Every rule, from row level security to rate limits, is enforced in the database. | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Supabase, Playwright |
+| **[Whisperbox](https://github.com/Shahryartariq/whisperbox)** · [live](https://getwhisperbox.vercel.app) | Ask a question, share the link and read anonymous answers as they arrive. Nobody signs up. Firestore security rules do the protecting, and they have their own tests. | Next.js, TypeScript, Tailwind CSS, Firebase, Playwright |
+| **[Zaproom](https://github.com/Shahryartariq/zaproom)** · [live](https://zaproom.vercel.app) | Video, voice and text chat in the browser with no sign-up: a live lobby of rooms, a global chat with private messages, text-only rooms and random 1-to-1 stranger chat. | Next.js, TypeScript, LiveKit, WebRTC, Playwright |
 
 ### Everyday tools
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Listzero](https://github.com/Shahryartariq/listzero)** · [live](https://listzero.vercel.app) | A to-do list for busy minds. Quick add reads the date, priority and list from a sentence, Today shows one number to bring to zero, and focus mode puts one task on screen. Works offline, syncs across devices, supports shared lists. | React 19, TypeScript, Vite, Better Auth, Drizzle, Postgres, Vitest, Playwright |
-| **[Playpace](https://github.com/Shahryartariq/playpace)** · [live](https://getplaypace.vercel.app) | How long a YouTube playlist takes at any speed, with daily watch plans you can add to your calendar. 12 languages, including Urdu and Arabic. | Next.js 16, TypeScript, YouTube Data API, Vitest, Playwright |
-| **[Plainplay](https://github.com/Shahryartariq/plainplay)** · [live](https://plainplay.vercel.app) | YouTube without the rabbit hole. Search, watch and leave: no feed, no recommendations, no comments, no Shorts. Saves your place and turns playlists into courses. | Next.js 16, TypeScript, YouTube Data API, Vitest, Playwright |
-| **[Skycast](https://github.com/Shahryartariq/skycast)** · [live](https://getskycast.vercel.app) | Pakistan weather for 50 cities: live conditions, 5-day forecasts, air quality and ten years of climate data. The page colour follows the real sky. | Next.js 16, TypeScript, OpenWeather, Open-Meteo, Postgres, Vitest, Playwright |
-| **[Luckbox](https://github.com/Shahryartariq/luckbox)** · [live](https://luckbox-kappa.vercel.app) | Eight browser games, from Blackjack and Mines to Sudoku, 2048 and an unbeatable Tic Tac Toe. No sign-up; your records stay in your browser. | TypeScript (no framework), Vite, Vitest, Playwright |
+| **[Listzero](https://github.com/Shahryartariq/listzero)** · [live](https://listzero.vercel.app) | A to-do list for busy minds. Quick add reads the date, priority and list from a sentence, Today shows one number to bring to zero, and focus mode puts one task on screen. Works offline, syncs across devices, supports shared lists. | React, Vite, TypeScript, Vitest, Playwright |
+| **[Luckbox](https://github.com/Shahryartariq/luckbox)** · [live](https://luckbox-kappa.vercel.app) | Eight browser games, from Blackjack and Mines to Sudoku, 2048 and an unbeatable Tic Tac Toe. No sign-up; your records stay in your browser. | Vite, TypeScript, Playwright |
+| **[Plainplay](https://github.com/Shahryartariq/plainplay)** · [live](https://plainplay.vercel.app) | YouTube without the rabbit hole. Search, watch and leave: no feed, no recommendations, no comments, no Shorts. Saves your place and turns playlists into courses. | Next.js, TypeScript, YouTube Data API, Playwright |
+| **[Playpace](https://github.com/Shahryartariq/playpace)** · [live](https://getplaypace.vercel.app) | How long a YouTube playlist takes at any speed, with daily watch plans you can add to your calendar. 12 languages, including Urdu and Arabic. | Next.js, TypeScript, YouTube Data API, Playwright |
+| **[Skycast](https://github.com/Shahryartariq/skycast)** · [live](https://getskycast.vercel.app) | Pakistan weather for 50 cities: live conditions, 5-day forecasts, air quality and ten years of climate data. The page colour follows the real sky. | Next.js, TypeScript, OpenWeather, Vitest, Playwright |
 
 ### Developer tools
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Authforge](https://github.com/Shahryartariq/authforge)** · [live](https://getauthforge.vercel.app) | Auth to drop into any new Next.js app: email and password, Google and GitHub, two-factor, passkeys, roles and an admin panel. | Next.js 16, Better Auth, PostgreSQL, Drizzle or Prisma, Playwright |
-| **[Wipeout](https://github.com/Shahryartariq/wipeout-dev)** · [site](https://getwipeout.vercel.app) | Windows app that deletes folders Windows won't let you delete. Names the dev server, terminal or app holding a folder, stops it with one click, and wipes `node_modules` fast. | Electron, Node.js, C#, PowerShell |
-| **[Seekvo](https://github.com/Shahryartariq/seekvo)** · [site](https://seekvo.vercel.app) | File search and cleanup for Windows that reads the NTFS index directly. In development: the search engine is written, and the site has a working demo. | Rust, Next.js 16, TypeScript |
+| **[Authforge](https://github.com/Shahryartariq/authforge)** · [live](https://getauthforge.vercel.app) | Auth to drop into any new Next.js app: email and password, Google and GitHub, two-factor, passkeys, roles and an admin panel. | Next.js, TypeScript, Better Auth, Drizzle, PostgreSQL |
+| **[Seekvo](https://github.com/Shahryartariq/seekvo)** · [live](https://seekvo.vercel.app) | File search and cleanup for Windows that reads the NTFS index directly. In development: the search engine is written, and the site has a working demo. | Next.js, Tauri, Rust, TypeScript |
+| **[Wipeout](https://github.com/Shahryartariq/wipeout-dev)** · [live](https://getwipeout.vercel.app) | Windows app that deletes folders Windows won't let you delete. Names the dev server, terminal or app holding a folder, stops it with one click, and wipes node_modules fast. | Electron, JavaScript, C#, PowerShell |
+
+<!-- projects:end -->
 
 **What the Next.js apps have in common:** strict TypeScript, unit and end-to-end tests on desktop and mobile (including automated accessibility checks), GitHub Actions CI, a strict Content Security Policy, and SEO basics (sitemap, Open Graph images, canonical URLs).
 

@@ -1,0 +1,48 @@
+name: Update project list
+
+# Rebuilds the project tables in README.md from the repositories that have the `portfolio` topic.
+# Runs once a day, when the script changes, and on demand from the Actions tab.
+on:
+  schedule:
+    - cron: "23 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/build-projects.mjs
+      - .github/workflows/projects.yml
+
+permissions:
+  contents: write # Commits README.md when the list changed. Nothing else.
+
+concurrency:
+  group: projects
+  cancel-in-progress: false
+
+jobs:
+  build:
+    name: Rebuild the project list
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+
+      - name: Rebuild README.md
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: node scripts/build-projects.mjs
+
+      - name: Commit if the list changed
+        run: |
+          if git diff --quiet README.md; then
+            echo "No change." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update the project list from repository details" README.md
+          git push
+          echo "README.md updated." >> "$GITHUB_STEP_SUMMARY"
