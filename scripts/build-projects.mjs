@@ -45,18 +45,18 @@ const STACK = [
 const MAX_STACK = 7;
 
 async function fetchRepos() {
+  // The repository list, not search: search results can lag behind a changed description or topic.
   const headers = { Accept: "application/vnd.github+json", "User-Agent": "profile-readme-builder" };
   if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
-  const q = encodeURIComponent(`user:${OWNER} topic:${TOPIC} is:public archived:false fork:false`);
   const repos = [];
   for (let page = 1; ; page++) {
-    const res = await fetch(`https://api.github.com/search/repositories?q=${q}&per_page=100&page=${page}`, { headers });
+    const res = await fetch(`https://api.github.com/users/${OWNER}/repos?type=owner&per_page=100&page=${page}`, { headers });
     if (!res.ok) throw new Error(`GitHub answered ${res.status}: ${await res.text()}`);
-    const data = await res.json();
-    repos.push(...data.items);
-    if (repos.length >= data.total_count || data.items.length === 0) break;
+    const items = await res.json();
+    repos.push(...items);
+    if (items.length < 100) break;
   }
-  return repos;
+  return repos.filter((r) => !r.private && !r.archived && !r.fork && (r.topics || []).includes(TOPIC));
 }
 
 function nameAndSummary(repo) {
