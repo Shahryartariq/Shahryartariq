@@ -79,12 +79,12 @@ Merged:
 - **tailwind-merge:** [make `scale-none` merge with the other scale classes](https://github.com/dcastil/tailwind-merge/pull/783)
 - **tailwind-merge:** [stop `line-clamp` from keeping earlier `overflow-x` and `overflow-y` classes](https://github.com/dcastil/tailwind-merge/pull/784)
 - **sanitize-html** (ApostropheCMS): [keep `transformTags` names from leaking into later closing tags](https://github.com/apostrophecms/apostrophe/pull/5782)
+- **launder** (ApostropheCMS): [accept `mailto:`, `tel:` and `sms:` in any letter case](https://github.com/apostrophecms/apostrophe/pull/5785)
+- **Ant Design:** [document the Tour `steps` prop and correct the `onChange` description](https://github.com/ant-design/ant-design/pull/60043)
 
 In review:
 
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
-- **Ant Design:** [document the Tour `steps` prop and correct the `onChange` description](https://github.com/ant-design/ant-design/pull/60043)
-- **launder** (ApostropheCMS): [accept `mailto:`, `tel:` and `sms:` in any letter case](https://github.com/apostrophecms/apostrophe/pull/5785)
 - **launder** (ApostropheCMS): [return the default from `launder.date` for input that is not a date](https://github.com/apostrophecms/apostrophe/pull/5784)
 - **better-auth:** [stop uuid id defaults from causing Prisma and Drizzle schema drift](https://github.com/better-auth/better-auth/pull/12944)
 - **better-auth:** [load auth configs that import `server-only`](https://github.com/better-auth/better-auth/pull/12945)
