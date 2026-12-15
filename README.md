@@ -45,7 +45,6 @@ A recipe website with an AI kitchen helper. Search about 800 recipes from around
 
 | Project | What it does | Stack |
 |---|---|---|
-| **[Flexit](https://github.com/Shahryartariq/flexit)** · [live](https://getflexit.vercel.app) | A feed for sharing what you made, learned or achieved, in any skill. Live feed, likes, comments and notifications. Every rule, from row level security to rate limits, is enforced in the database. | Next.js, TypeScript, Tailwind CSS, PostgreSQL, Supabase, Playwright |
 | **[Whisperbox](https://github.com/Shahryartariq/whisperbox)** · [live](https://getwhisperbox.vercel.app) | Ask a question, share the link and read anonymous answers as they arrive. Nobody signs up. Firestore security rules do the protecting, and they have their own tests. | Next.js, TypeScript, Tailwind CSS, Firebase, Playwright |
 | **[Zaproom](https://github.com/Shahryartariq/zaproom)** · [live](https://zaproom.vercel.app) | Video, voice and text chat in the browser with no sign-up: a live lobby of rooms, a global chat with private messages, text-only rooms and random 1-to-1 stranger chat. | Next.js, TypeScript, LiveKit, WebRTC, Playwright |
 
