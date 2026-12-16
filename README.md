@@ -92,7 +92,7 @@ In review:
 
 ## Other work
 
-- **[FL_Research_Demo](https://github.com/Shahryartariq/FL_Research_Demo)**: research demo that uses smart contracts to secure federated learning.
+- **[smart-contract-secured-federated-learning](https://github.com/Shahryartariq/smart-contract-secured-federated-learning)**: research demo that uses smart contracts to secure federated learning from dishonest servers.
 - **[PlantsHome](https://github.com/Shahryartariq/plantshome)**: Android plant-care app in Java with Firebase Auth: daily care tasks, badges and email-verified accounts.
 
 ## Tech I use
