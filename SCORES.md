@@ -1,18 +1,18 @@
 # Scores
 
-Last checked: 2026-12-15. The rules for these scores are in `CLAUDE.md`. Only public repositories with the `portfolio` topic are listed here.
+Last checked: 2026-12-21. The rules for these scores are in `CLAUDE.md`. Only public repositories with the `portfolio` topic are listed here.
 
-## GitHub score: 99 of 100
+## GitHub score: 89 of 100
 
 | Part | Points | Note |
 |---|---|---|
 | Average portfolio repository score, scaled to 70 | 69.3 of 70 | The average is 99.1 across 16 repositories. |
-| Pins are the six highest-scoring repositories | 10 of 10 | Thirteen repositories score 100, and the last known pins are all among them. The pins could not be read through the GitHub API on this check, so this part should be confirmed on the profile page. |
-| Open source section matches GitHub | 10 of 10 | 6 merged and 6 in review, all listed in the right state. |
+| Pins are the six highest-scoring repositories | 10 of 10 | The pins are authforge, hashwire, playpace, satscope, skycast and tensorwire, and all six score 100. |
+| Open source section matches GitHub | 0 of 10 | The Material UI pull request was merged on 2026-12-17 and the README still lists it as in review. Pull request #17 moves it to Merged, and this part returns to 10 when that is merged. GitHub has 7 merged and 5 in review. |
 | No listed repository below the listing bar | 5 of 5 | Every listed repository has a description, a live link, a README screenshot and passing CI. |
-| "Update project list" ran in the last two days | 5 of 5 | Last successful run on 2026-12-15. |
+| "Update project list" ran in the last two days | 5 of 5 | Last successful run on 2026-12-20. |
 
-Up from 91 on 2026-12-14. CI now passes on listzero and zaproom, portfolio has a README screenshot, the pull requests open for more than 14 days were closed or merged, and flexit is no longer listed.
+Down from 99 on 2026-12-15. The only change is the Open source section, which is one pull request behind GitHub. No repository score moved.
 
 ## Portfolio repositories
 
