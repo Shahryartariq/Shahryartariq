@@ -38,7 +38,7 @@ A recipe website with an AI kitchen helper. Search about 800 recipes from around
 | Project | What it does | Stack |
 |---|---|---|
 | **[Hashwire](https://github.com/Shahryartariq/hashwire)** · [live](https://hashwire.vercel.app) | Crypto news by blockchain. 22 networks, each with its own page, live price and 24h change. Reads 38 feeds every hour and groups reports of the same story. | Next.js, TypeScript, CoinGecko API, Vitest, Playwright |
-| **[Portfolio](https://github.com/Shahryartariq/portfolio)** · [live](https://shehryartariq.vercel.app) | My portfolio. The experience timeline is a hash-linked chain you can verify in the browser, the contact form does proof of work before sending, and my GitHub contributions render as a 3D city. | Next.js, TypeScript, Web Crypto, Web Workers, Playwright |
+| **[Portfolio](https://github.com/Shahryartariq/portfolio)** · [live](https://shehryartariq.me) | My portfolio. The experience timeline is a hash-linked chain you can verify in the browser, the contact form does proof of work before sending, and my GitHub contributions render as a 3D city. | Next.js, TypeScript, Web Crypto, Web Workers, Playwright |
 | **[Satscope](https://github.com/Shahryartariq/satscope)** · [live](https://satscope.vercel.app) | Bitcoin wallet checkup. Finds inscriptions and Runes at risk of being spent by accident and fixes them in one signed transaction (PSBT); proves address ownership with BIP-322. | Next.js, TypeScript, LaserEyes, Playwright |
 
 ### Real-time and social
