@@ -30,6 +30,7 @@ A free app to split bills with friends, keep up with rent and utilities, and see
 
 | Project | What it does | Stack |
 |---|---|---|
+| **[Bitebox](https://github.com/Shahryartariq/bitebox)** · [live](https://bitebox-recipes.vercel.app) | Recipe website: search about 800 recipes and Pakistani favourites, cook with what you have, import any recipe link, and ask AI for ingredient swaps. Next.js, TypeScript, Gemini. | Next.js, TypeScript, Tailwind CSS, Vercel AI SDK, Google Gemini, Vitest, Playwright |
 | **[Tensorwire](https://github.com/Shahryartariq/tensorwire)** · [live](https://tensorwire.vercel.app) | Today's AI news on one page. Reads 58 feeds from AI labs, newsrooms and independent builders every hour, and lists each story once with every source. | Next.js, TypeScript, Vitest, Playwright |
 | **[TidyText](https://github.com/Shahryartariq/tidytext)** · [live](https://tidytext.vercel.app) | Free, private text cleaner. Fixes PDF line breaks, removes extra spaces and duplicates, fixes grammar, paraphrases and counts words, all in the browser. | Django, JavaScript, Python, Transformers.js, Docker |
 
