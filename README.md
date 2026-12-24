@@ -6,21 +6,21 @@ Full-stack developer at VisionTech in Islamabad, Pakistan. I build web apps with
 
 ---
 
-## Featured: Bitebox
+## Featured: Barabar
 
-**[Bitebox](https://github.com/Shahryartariq/bitebox) · [live demo](https://bitebox-recipes.vercel.app)**
+**[Barabar](https://usebarabar.com)** · [try the bill split calculator, no account needed](https://usebarabar.com/bill-split-calculator) · private code
 
-A recipe website with an AI kitchen helper. Search about 800 recipes from around the world, including Pakistani favourites written for home kitchens, or paste a link from any recipe site.
+A free app to split bills with friends, keep up with rent and utilities, and see where your money goes. *Barabar* is Urdu for "even": when the accounts are barabar, nobody owes anybody.
 
-<a href="https://bitebox-recipes.vercel.app"><img src="https://raw.githubusercontent.com/Shahryartariq/bitebox/main/docs/screenshots/home.jpg" alt="Bitebox home page with recipe search and Pakistani favourites" width="80%"></a>
+<a href="https://usebarabar.com"><img src="docs/barabar-home.jpg" alt="Barabar home page with an example trip: three shared costs and who pays whom" width="80%"></a>
 
-- **Cook with what you have.** Add the ingredients in your kitchen and Bitebox ranks recipes by how many of them each one uses and how little else you'd need to buy.
-- **Swap a missing ingredient.** One tap suggests replacements with amounts for that recipe, and says how the taste or texture changes.
-- **Ask the kitchen helper.** "Make it spicier", "cook it without oil", "make it vegetarian", or your own question. Answers stream in as they're written.
-- **Import any recipe link.** Bitebox reads the schema.org Recipe data most food sites publish and shows it in the same view, with a link back to the publisher. The server-side fetch is guarded against request forgery.
-- **Made for the kitchen.** Scale amounts with proper kitchen fractions, save recipes without an account, print a clean copy, light and dark themes.
+- **Split any way you like.** Equally, by amount, by shares, by percent or by who had what. Friends don't need an account: add them by name.
+- **Shares always add up.** Amounts are stored as whole paisa, never as decimals, and the rounding is shared out so the total matches the bill exactly.
+- **Settle up person to person.** See who pays whom, copy their JazzCash, Easypaisa or bank details, and send a reminder on WhatsApp.
+- **Keep up with bills.** Rent, electricity, gas, internet and school fees, with what's late and what's due this week. Marking one paid records the spending and moves the next due date on.
+- **Ask an AI assistant.** Barabar is also a read-only MCP server with OAuth sign-in, so you can connect Claude or ChatGPT and ask "Whom do I need to pay?".
 
-**Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, Vercel AI SDK with Google Gemini, Neon Postgres, Vitest, Playwright with axe.
+**Stack:** Next.js 16, React 19, TypeScript, Tailwind CSS 4, PostgreSQL with Drizzle, Better Auth, Vitest, Playwright with axe.
 
 ## Projects
 
