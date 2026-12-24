@@ -85,6 +85,8 @@ Merged:
 
 In review:
 
+- **tailwind-merge:** [stop `decoration-slice` and `decoration-clone` from being treated as text decoration colors](https://github.com/dcastil/tailwind-merge/pull/818)
+- **Ant Design:** [document the DirectoryTree default values for `blockNode` and `showIcon`](https://github.com/ant-design/ant-design/pull/60285)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
 - **launder** (ApostropheCMS): [return the default from `launder.date` for input that is not a date](https://github.com/apostrophecms/apostrophe/pull/5784)
