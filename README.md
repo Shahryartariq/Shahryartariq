@@ -86,6 +86,9 @@ Merged:
 
 In review:
 
+- **React Hook Form:** [validate the new rows of a field array in `setValue` instead of the previous inputs](https://github.com/react-hook-form/react-hook-form/pull/14214)
+- **Alloy** (Rust, Ethereum): [send the MEV-Share refund fields as JSON numbers](https://github.com/alloy-rs/alloy/pull/4690)
+- **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
 - **tailwind-merge:** [stop `decoration-slice` and `decoration-clone` from being treated as text decoration colors](https://github.com/dcastil/tailwind-merge/pull/818)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
