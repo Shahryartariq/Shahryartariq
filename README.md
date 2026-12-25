@@ -87,13 +87,19 @@ Merged:
 In review:
 
 - **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
-- **Alloy** (Rust, Ethereum): [send the MEV-Share refund fields as JSON numbers](https://github.com/alloy-rs/alloy/pull/4690)
-- **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
-- **tailwind-merge:** [stop `decoration-slice` and `decoration-clone` from being treated as text decoration colors](https://github.com/dcastil/tailwind-merge/pull/818)
+- **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
+- **tRPC:** [report stream-like results in `httpBatchLink` calls to `onError`](https://github.com/trpc/trpc/pull/8387)
+- **Hugging Face** (huggingface.js): [hash only the new data for repeated appends to git repos](https://github.com/huggingface/huggingface.js/pull/3131)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
-- **launder** (ApostropheCMS): [return the default from `launder.date` for input that is not a date](https://github.com/apostrophecms/apostrophe/pull/5784)
+- **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
+- **Hono** (zod-openapi): [drop the regex of a path parameter from the document paths](https://github.com/honojs/middleware/pull/2410)
+- **viem** (Ethereum): [derive the `yParity` of an EIP-7702 authorization from `v`](https://github.com/wevm/viem/pull/6006)
+- **Alloy** (Rust, Ethereum): [send the MEV-Share refund fields as JSON numbers](https://github.com/alloy-rs/alloy/pull/4690)
 - **better-auth:** [stop uuid id defaults from causing Prisma and Drizzle schema drift](https://github.com/better-auth/better-auth/pull/12944)
+- **Valibot:** [run the full pipe of missing entries with a fallback](https://github.com/open-circle/valibot/pull/1887)
+- **tailwind-merge:** [stop `decoration-slice` and `decoration-clone` from being treated as text decoration colors](https://github.com/dcastil/tailwind-merge/pull/818)
+- **launder** (ApostropheCMS): [return the default from `launder.date` for input that is not a date](https://github.com/apostrophecms/apostrophe/pull/5784)
 
 ## Other work
 
