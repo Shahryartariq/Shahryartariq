@@ -91,6 +91,7 @@ In review:
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
 - **tRPC:** [report stream-like results in `httpBatchLink` calls to `onError`](https://github.com/trpc/trpc/pull/8387)
 - **Hugging Face** (huggingface.js): [hash only the new data for repeated appends to git repos](https://github.com/huggingface/huggingface.js/pull/3131)
+- **Ollama** (ollama-js): [cancel the request when a stream is left early](https://github.com/ollama/ollama-js/pull/361)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
 - **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
