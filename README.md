@@ -85,8 +85,15 @@ Merged:
 - **Ant Design:** [document the DirectoryTree default values for `blockNode` and `showIcon`](https://github.com/ant-design/ant-design/pull/60285)
 - **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
 
+Co-authored (my pull request was replaced by a maintainer's, which is merged and credits me):
+
+- **better-auth:** [load auth configs that import `server-only`](https://github.com/better-auth/better-auth/pull/13599)
+- **React Hook Form:** [validate the new rows of a field array in `setValue` instead of the previous inputs](https://github.com/react-hook-form/react-hook-form/pull/14220)
+
 In review:
 
+- **Material UI:** [generate the component color tokens for custom palette colors](https://github.com/mui/material-ui/pull/50250)
+- **Ant Design** (TreeSelect): [keep the order of values that are not in the tree](https://github.com/react-component/tree-select/pull/697)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
 - **tRPC:** [report stream-like results in `httpBatchLink` calls to `onError`](https://github.com/trpc/trpc/pull/8387)
