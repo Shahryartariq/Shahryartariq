@@ -94,7 +94,6 @@ In review:
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
 - **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
 - **Hono** (zod-openapi): [drop the regex of a path parameter from the document paths](https://github.com/honojs/middleware/pull/2410)
-- **viem** (Ethereum): [derive the `yParity` of an EIP-7702 authorization from `v`](https://github.com/wevm/viem/pull/6006)
 - **Alloy** (Rust, Ethereum): [send the MEV-Share refund fields as JSON numbers](https://github.com/alloy-rs/alloy/pull/4690)
 - **better-auth:** [stop uuid id defaults from causing Prisma and Drizzle schema drift](https://github.com/better-auth/better-auth/pull/12944)
 - **Valibot:** [run the full pipe of missing entries with a fallback](https://github.com/open-circle/valibot/pull/1887)
