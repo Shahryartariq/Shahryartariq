@@ -88,6 +88,7 @@ In review:
 
 - **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
+- **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
 - **tRPC:** [report stream-like results in `httpBatchLink` calls to `onError`](https://github.com/trpc/trpc/pull/8387)
 - **Hugging Face** (huggingface.js): [hash only the new data for repeated appends to git repos](https://github.com/huggingface/huggingface.js/pull/3131)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
