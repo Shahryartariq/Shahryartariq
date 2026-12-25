@@ -87,7 +87,6 @@ Merged:
 In review:
 
 - **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
-- **React Hook Form:** [validate the new rows of a field array in `setValue` instead of the previous inputs](https://github.com/react-hook-form/react-hook-form/pull/14214)
 - **Alloy** (Rust, Ethereum): [send the MEV-Share refund fields as JSON numbers](https://github.com/alloy-rs/alloy/pull/4690)
 - **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
 - **tailwind-merge:** [stop `decoration-slice` and `decoration-clone` from being treated as text decoration colors](https://github.com/dcastil/tailwind-merge/pull/818)
