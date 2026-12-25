@@ -83,10 +83,10 @@ Merged:
 - **Ant Design:** [document the Tour `steps` prop and correct the `onChange` description](https://github.com/ant-design/ant-design/pull/60043)
 - **Material UI:** [fix the color manipulators for space-separated `rgb()` and `hsl()` colors](https://github.com/mui/material-ui/pull/49965)
 - **Ant Design:** [document the DirectoryTree default values for `blockNode` and `showIcon`](https://github.com/ant-design/ant-design/pull/60285)
+- **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
 
 In review:
 
-- **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
 - **tRPC:** [report stream-like results in `httpBatchLink` calls to `onError`](https://github.com/trpc/trpc/pull/8387)
