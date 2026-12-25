@@ -2,7 +2,7 @@
 
 Full-stack developer at VisionTech in Islamabad, Pakistan. I build web apps with **TypeScript, React, Next.js, Node.js and Django**, and ship each one with tests, CI and a live URL. Right now I'm going deeper into **blockchain and AI**.
 
-**[Portfolio: shehryartariq.me](https://shehryartariq.me)** · [LinkedIn](https://www.linkedin.com/in/muhammadshehryartariq/)
+**[Portfolio: shehryartariq.me](https://shehryartariq.me)** · [Blog: sherrybuilds.tech](https://sherrybuilds.tech) · [LinkedIn](https://www.linkedin.com/in/muhammadshehryartariq/)
 
 ---
 
