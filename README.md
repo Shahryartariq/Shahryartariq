@@ -8,9 +8,9 @@ Full-stack developer at VisionTech in Islamabad, Pakistan. I build web apps with
 
 ## Featured: Barabar
 
-**[Barabar](https://usebarabar.com)** · [try the bill split calculator, no account needed](https://usebarabar.com/bill-split-calculator) · private code
+**[Open Barabar](https://usebarabar.com)** · [Split a bill without signing up](https://usebarabar.com/bill-split-calculator) · private code
 
-A free app to split bills with friends, keep up with rent and utilities, and see where your money goes. *Barabar* is Urdu for "even": when the accounts are barabar, nobody owes anybody.
+Trips, dinners, rent, electricity: Barabar works out who owes whom, keeps track of what's due, and shows where your money goes. Free, with no ads.
 
 <a href="https://usebarabar.com"><img src="docs/barabar-home.jpg" alt="Barabar home page with an example trip: three shared costs and who pays whom" width="80%"></a>
 
