@@ -100,6 +100,7 @@ In review:
 - **Hugging Face** (huggingface.js): [hash only the new data for repeated appends to git repos](https://github.com/huggingface/huggingface.js/pull/3131)
 - **Ollama** (ollama-js): [cancel the request when a stream is left early](https://github.com/ollama/ollama-js/pull/361)
 - **Mermaid:** [warn when a class diagram link or callback names an undeclared class](https://github.com/mermaid-js/mermaid/pull/9547)
+- **TypeORM:** [apply the id transformer when comparing saved relations](https://github.com/typeorm/typeorm/pull/13222)
 - **Payload CMS:** [backport of a maintainer's v4 fix to 3.x: apply each collection's access rules separately in polymorphic joins](https://github.com/payloadcms/payload/pull/20765)
 - **Recharts:** [add a `verticalAnchor` prop for the tick labels of `XAxis` and `YAxis`](https://github.com/recharts/recharts/pull/8781)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
