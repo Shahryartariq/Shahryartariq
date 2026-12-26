@@ -93,12 +93,18 @@ Co-authored (my pull request was replaced by a maintainer's, which is merged and
 In review:
 
 - **Material UI:** [generate the component color tokens for custom palette colors](https://github.com/mui/material-ui/pull/50250)
+- **Svelte:** [evaluate the expression inside a valueless `<option>` once](https://github.com/sveltejs/svelte/pull/20052)
+- **Prettier:** [fix extra indentation in nested parentheses in CSS values](https://github.com/prettier/prettier/pull/20904)
 - **Ant Design** (TreeSelect): [keep the order of values that are not in the tree](https://github.com/react-component/tree-select/pull/697)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
 - **tRPC:** [report stream-like results in `httpBatchLink` calls to `onError`](https://github.com/trpc/trpc/pull/8387)
 - **Hugging Face** (huggingface.js): [hash only the new data for repeated appends to git repos](https://github.com/huggingface/huggingface.js/pull/3131)
 - **Ollama** (ollama-js): [cancel the request when a stream is left early](https://github.com/ollama/ollama-js/pull/361)
+- **Mermaid:** [warn when a class diagram link or callback names an undeclared class](https://github.com/mermaid-js/mermaid/pull/9547)
+- **TypeORM:** [apply the id transformer when comparing saved relations](https://github.com/typeorm/typeorm/pull/13222)
+- **Payload CMS:** [backport of a maintainer's v4 fix to 3.x: apply each collection's access rules separately in polymorphic joins](https://github.com/payloadcms/payload/pull/20765)
+- **Recharts:** [add a `verticalAnchor` prop for the tick labels of `XAxis` and `YAxis`](https://github.com/recharts/recharts/pull/8781)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
 - **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
