@@ -94,6 +94,7 @@ In review:
 
 - **Material UI:** [generate the component color tokens for custom palette colors](https://github.com/mui/material-ui/pull/50250)
 - **Svelte:** [evaluate the expression inside a valueless `<option>` once](https://github.com/sveltejs/svelte/pull/20052)
+- **Prettier:** [fix extra indentation in nested parentheses in CSS values](https://github.com/prettier/prettier/pull/20904)
 - **Ant Design** (TreeSelect): [keep the order of values that are not in the tree](https://github.com/react-component/tree-select/pull/697)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
