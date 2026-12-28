@@ -1,6 +1,6 @@
 # Scores
 
-Last checked: 2026-12-21. The rules for these scores are in `CLAUDE.md`. Only public repositories with the `portfolio` topic are listed here.
+Last checked: 2026-12-28. The rules for these scores are in `CLAUDE.md`. Only public repositories with the `portfolio` topic are listed here.
 
 ## GitHub score: 89 of 100
 
@@ -8,11 +8,11 @@ Last checked: 2026-12-21. The rules for these scores are in `CLAUDE.md`. Only pu
 |---|---|---|
 | Average portfolio repository score, scaled to 70 | 69.3 of 70 | The average is 99.1 across 16 repositories. |
 | Pins are the six highest-scoring repositories | 10 of 10 | The pins are authforge, hashwire, playpace, satscope, skycast and tensorwire, and all six score 100. |
-| Open source section matches GitHub | 0 of 10 | The Material UI pull request was merged on 2026-12-17 and the README still lists it as in review. Pull request #17 moves it to Merged, and this part returns to 10 when that is merged. GitHub has 7 merged and 5 in review. |
+| Open source section matches GitHub | 0 of 10 | The Hono pull request was merged on 2026-12-27 and the README still lists it as in review, and the Socket.IO and Sequelize pull requests opened on 2026-12-27 are not listed. Pull request #32 fixes all three, and this part returns to 10 when that is merged. GitHub has 10 merged and 25 in review. |
 | No listed repository below the listing bar | 5 of 5 | Every listed repository has a description, a live link, a README screenshot and passing CI. |
-| "Update project list" ran in the last two days | 5 of 5 | Last successful run on 2026-12-20. |
+| "Update project list" ran in the last two days | 5 of 5 | Last successful run on 2026-12-27. |
 
-Down from 99 on 2026-12-15. The only change is the Open source section, which is one pull request behind GitHub. No repository score moved.
+No change from 89 on 2026-12-21. The Open source section is again one pull request behind GitHub. No repository score moved.
 
 ## Portfolio repositories
 
