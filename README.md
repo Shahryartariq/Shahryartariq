@@ -91,6 +91,7 @@ Co-authored (my pull request was replaced by a maintainer's, which is merged and
 
 - **better-auth:** [load auth configs that import `server-only`](https://github.com/better-auth/better-auth/pull/13599)
 - **React Hook Form:** [validate the new rows of a field array in `setValue` instead of the previous inputs](https://github.com/react-hook-form/react-hook-form/pull/14220)
+- **viem** (Ethereum): [derive the `yParity` of an EIP-7702 authorization from `v`](https://github.com/wevm/viem/pull/6007)
 
 In review:
 
