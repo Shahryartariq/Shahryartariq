@@ -84,17 +84,21 @@ Merged:
 - **Material UI:** [fix the color manipulators for space-separated `rgb()` and `hsl()` colors](https://github.com/mui/material-ui/pull/49965)
 - **Ant Design:** [document the DirectoryTree default values for `blockNode` and `showIcon`](https://github.com/ant-design/ant-design/pull/60285)
 - **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
+- **Hono** (zod-openapi): [drop the regex of a path parameter from the document paths](https://github.com/honojs/middleware/pull/2410)
+- **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
 
 Co-authored (my pull request was replaced by a maintainer's, which is merged and credits me):
 
 - **better-auth:** [load auth configs that import `server-only`](https://github.com/better-auth/better-auth/pull/13599)
 - **React Hook Form:** [validate the new rows of a field array in `setValue` instead of the previous inputs](https://github.com/react-hook-form/react-hook-form/pull/14220)
+- **viem** (Ethereum): [derive the `yParity` of an EIP-7702 authorization from `v`](https://github.com/wevm/viem/pull/6007)
 
 In review:
 
 - **Material UI:** [generate the component color tokens for custom palette colors](https://github.com/mui/material-ui/pull/50250)
 - **Svelte:** [evaluate the expression inside a valueless `<option>` once](https://github.com/sveltejs/svelte/pull/20052)
 - **Prettier:** [fix extra indentation in nested parentheses in CSS values](https://github.com/prettier/prettier/pull/20904)
+- **Socket.IO:** [restore the session when the last packet has been purged](https://github.com/socketio/socket.io/pull/5704)
 - **Ant Design** (TreeSelect): [keep the order of values that are not in the tree](https://github.com/react-component/tree-select/pull/697)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
@@ -103,14 +107,13 @@ In review:
 - **Ollama** (ollama-js): [cancel the request when a stream is left early](https://github.com/ollama/ollama-js/pull/361)
 - **Mermaid:** [warn when a class diagram link or callback names an undeclared class](https://github.com/mermaid-js/mermaid/pull/9547)
 - **TypeORM:** [apply the id transformer when comparing saved relations](https://github.com/typeorm/typeorm/pull/13222)
+- **Sequelize:** [save instances whose version is unknown](https://github.com/sequelize/sequelize/pull/18758)
 - **Payload CMS:** [backport of a maintainer's v4 fix to 3.x: apply each collection's access rules separately in polymorphic joins](https://github.com/payloadcms/payload/pull/20765)
 - **pnpm** (GitHub Action): [name the lockfile of each extra verification record](https://github.com/pnpm/setup/pull/122)
 - **Recharts:** [add a `verticalAnchor` prop for the tick labels of `XAxis` and `YAxis`](https://github.com/recharts/recharts/pull/8781)
 - **Fabric.js:** [respect the right-to-left direction when text is on a path](https://github.com/fabricjs/fabric.js/pull/11335)
 - **Tailwind CSS:** [add the missing IntelliSense suggestions for `filter-none`, `backdrop-filter-none` and negative `hue-rotate` utilities](https://github.com/tailwindlabs/tailwindcss/pull/20790)
 - **Tailwind CSS:** [suggest bare spacing values for `auto-rows-*` and `auto-cols-*` utilities in IntelliSense](https://github.com/tailwindlabs/tailwindcss/pull/20792)
-- **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
-- **Hono** (zod-openapi): [drop the regex of a path parameter from the document paths](https://github.com/honojs/middleware/pull/2410)
 - **Alloy** (Rust, Ethereum): [send the MEV-Share refund fields as JSON numbers](https://github.com/alloy-rs/alloy/pull/4690)
 - **better-auth:** [stop uuid id defaults from causing Prisma and Drizzle schema drift](https://github.com/better-auth/better-auth/pull/12944)
 - **Valibot:** [run the full pipe of missing entries with a fallback](https://github.com/open-circle/valibot/pull/1887)
