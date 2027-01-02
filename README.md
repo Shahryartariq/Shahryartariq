@@ -86,6 +86,7 @@ Merged:
 - **Ant Design:** [keep the `style` and `className` of the Skeleton avatar, title and paragraph](https://github.com/ant-design/ant-design/pull/60302)
 - **Hono** (zod-openapi): [drop the regex of a path parameter from the document paths](https://github.com/honojs/middleware/pull/2410)
 - **NestJS Swagger:** [keep the `enumSchema` description of a named enum](https://github.com/nestjs/swagger/pull/4416)
+- **Svelte:** [evaluate the expression inside a valueless `<option>` once](https://github.com/sveltejs/svelte/pull/20052)
 
 Co-authored (my pull request was replaced by a maintainer's, which is merged and credits me):
 
@@ -96,9 +97,9 @@ Co-authored (my pull request was replaced by a maintainer's, which is merged and
 In review:
 
 - **Material UI:** [generate the component color tokens for custom palette colors](https://github.com/mui/material-ui/pull/50250)
-- **Svelte:** [evaluate the expression inside a valueless `<option>` once](https://github.com/sveltejs/svelte/pull/20052)
 - **Prettier:** [fix extra indentation in nested parentheses in CSS values](https://github.com/prettier/prettier/pull/20904)
 - **Socket.IO:** [restore the session when the last packet has been purged](https://github.com/socketio/socket.io/pull/5704)
+- **Mantine:** [respect the alignment and offset of `use-scroll-into-view` when the target is already at the start edge](https://github.com/mantinedev/mantine/pull/9824)
 - **Ant Design** (TreeSelect): [keep the order of values that are not in the tree](https://github.com/react-component/tree-select/pull/697)
 - **Supabase** (supabase-js): [send `Date` filter values as ISO 8601](https://github.com/supabase/supabase-js/pull/3164)
 - **Prisma:** [convert list elements in `set`, `push` and list filters](https://github.com/prisma/orm/pull/31677)
